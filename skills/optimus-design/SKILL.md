@@ -1,11 +1,11 @@
 ---
-name: optimus-design
-description: "Visual and experience design for websites, apps, software and games: art direction across media, user experience (navigation, hierarchy, states, forms), interface principles, game and gamification design, accessibility, motion. Orchestrates the installed design skills (frontend-design, emil-design-eng, audit-design-web, themes-visuels, design plugin) and the Design artifact type. Part of the Optimus family: not for sales copy (optimus-growth), legal content (optimus-law) or security (optimus-secure)."
+name: "optimus-design"
+description: "Visual and experience design for websites, apps, software and games: art direction across media, user experience, interface principles, game and gamification design, accessibility, motion graphics and short video, 3D web scenes. Orchestrates the installed design skills and the Design and Motion artifact types. Not for sales copy, legal content or security."
 ---
 
 # Optimus Design
 
-Version 1.0 (2026-12-01). Part of the Optimus family (optimus, optimus-law, optimus-secure, optimus-design, optimus-growth).
+Version 1.1 (2026-12-01). Part of the Optimus family (optimus, optimus-law, optimus-secure, optimus-design, optimus-growth).
 
 Answers one question: **"What does it look like, and how is it used?"** For websites, landing pages, apps, software, games and every visual support of a brand.
 
@@ -34,6 +34,9 @@ Answer in the user's language. Explain each design choice in one plain sentence 
 | Button labels, error messages, empty states | `design:ux-copy` (plugin) |
 | Design system, tokens, components | `design:design-system` (plugin), Design System artifact type |
 | Visuals for social posts, covers, print | Canva connector if connected |
+| Short animated film, motion piece, explainer | Motion artifact type, `video-making` skill |
+| Scroll-linked animation on a web page | `gsap-scrolltrigger` |
+| 3D scene, 3D product, 3D effects on a page | `threejs-fundamentals`, `threejs-animation`, `threejs-postprocessing` |
 
 If a listed skill is missing, apply its principle from this file and suggest finding it with optimus.
 
@@ -109,6 +112,27 @@ For educational games, gamified apps and playful interfaces:
 - Information never carried by color alone.
 - Motion reduced when the user's system asks for it.
 
+## Module 6. Motion graphics and short video
+
+For product demos, explainers, social clips (Reels, TikTok, Shorts), animated charts and title sequences.
+
+- **Story first**: one message per clip. Structure: hook (first 1 to 2 seconds), problem, solution or demo, proof, call to action. Write the script and a shot list before animating.
+- **Formats**: 9:16 for Reels, TikTok and Shorts; 1:1 or 4:5 for feeds; 16:9 for YouTube and websites. Keep text inside safe margins so the platform interface does not cover it.
+- **Kinetic typography**: few words per screen, large type, one idea per beat; text stays on screen long enough to be read twice.
+- **Animated data**: count-ups, bars that grow, lines that draw in; always label units and the source.
+- **Rhythm**: cut on the beat or on speech pauses; vary pace (fast hook, calmer explanation); 15 to 45 seconds for social clips.
+- **Motion principles**: ease in and out, anticipation and overshoot for playful brands, staggered entrances, consistent durations from the brand sheet. Respect reduced-motion settings on websites.
+- **Sound and captions**: most social videos are watched muted, so burn in captions. A transcript can be produced from a supplied audio or video file in the workspace (for example with Whisper), then turned into captions.
+- **Tools in this environment**: the Motion artifact type and the `video-making` skill for videos; `gsap-scrolltrigger` and the Three.js skills for animated web pages. Command-line video pipelines (Remotion, Hyperframes, FFmpeg scripts run by the user) are out of scope in the chat app: say so plainly and offer the in-app route.
+- **Honesty**: no fake interface footage presented as the real product, no invented numbers in animated charts.
+
+## Module 7. 3D on the web
+
+- Use 3D only when it explains or sells better than a flat image (product you can turn, playful hero, game).
+- Keep it light: one hero scene per page, compressed models (glTF with Draco or meshopt), capped pixel ratio, a static fallback image for slow devices and reduced motion.
+- Load three.js as ES modules through an import map pinned to a fixed version; never an unpinned URL.
+- Use only models and textures with a clear free license (CC0 or similar) and credit them when the license asks for it.
+
 ## Answer format
 
 ```
@@ -136,3 +160,4 @@ Skills used: optimus-design (+ installed design skills used)
 ## Changelog
 
 - 1.0 (2026-12-01): first version. Art direction across media, UX principles, websites, games and gamification, accessibility, orchestration of installed design skills.
+- 1.1 (2026-12-01): modules Motion graphics and short video, and 3D on the web; orchestration of the Motion artifact type, video-making, gsap-scrolltrigger and the Three.js skills.
