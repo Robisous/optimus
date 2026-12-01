@@ -1,11 +1,11 @@
 ---
 name: optimus-law
-description: "French and EU law method for business and personal questions: company creation, contracts and terms of sale, GDPR obligations, employment and apprenticeship, employee protection, international trade, CSR, ethics and duty of vigilance, consumer and housing matters. Verifies every rule on official sources (Legifrance, EUR-Lex, service-public.fr, CNIL, URSSAF) and cites them with the date checked. Part of the Optimus family: not for technical security (optimus-secure), design (optimus-design) or marketing copy (optimus-growth). Not legal advice."
+description: "French and EU law method for business and personal questions: company creation, contracts and terms of sale, GDPR obligations, employment and apprenticeship, employee protection, international trade, CSR, ethics and duty of vigilance, consumer and housing matters, licenses and resale rights of third-party resources (code, fonts, images, 3D, sounds). Verifies every rule on official sources (Legifrance, EUR-Lex, service-public.fr, CNIL, URSSAF) and cites them with the date checked. Part of the Optimus family: not for technical security (optimus-secure), design (optimus-design) or marketing copy (optimus-growth). Not legal advice."
 ---
 
 # Optimus Law
 
-Version 1.0 (2026-12-01). Part of the Optimus family (optimus, optimus-law, optimus-secure, optimus-design, optimus-growth).
+Version 1.1 (2026-12-01). Part of the Optimus family (optimus, optimus-law, optimus-secure, optimus-design, optimus-growth, optimus-scout, optimus-scholar).
 
 A method for legal questions under **French and EU law**, for entrepreneurs, students, employees and individuals. It answers one question: **"Am I allowed to, and what does the law require of me?"**
 
@@ -138,6 +138,36 @@ Explain every acronym in plain words the first time.
 - **Administrative steps**: service-public.fr, France Services.
 - **Free help**: ADIL (housing), points-justice and maisons de justice et du droit, conciliateur de justice, consumer associations.
 
+### 8. Licenses and resale rights (licences et droits de revente)
+
+The question: "Can I use this resource in something I sell, and can I sell the resource itself?" Under French law, using a protected work without the author's consent is infringement (Code de la propriété intellectuelle, article L122-4: verify the current text). A license is that consent, with its conditions.
+
+- **Always read the official license page** of the resource at the time of use, and note the link and the date. Licenses change, and one site can host items under different licenses.
+- **Two different questions**: use **inside** a product that is sold (a site, an app, a video, a template) and **resale of the file itself** (selling a font, a photo or a 3D model as such). Most free licenses allow the first, many forbid the second.
+- **Verdict scale**: ✅ usable in a product that is sold · ⚠️ commercial use under conditions · ❌ personal or non-commercial use only, or no license found.
+
+| License | Inside a sold product | Resale of the file alone | Conditions |
+|---|---|---|---|
+| CC0, public domain | ✅ | ✅ | None |
+| MIT, ISC, BSD, Apache 2.0 (code) | ✅ | ✅ as part of software | Keep the copyright and license notice (Apache: also the NOTICE file) |
+| SIL Open Font License (fonts) | ✅ including embedded in a template | ❌ the font cannot be sold alone | Keep the license with the font file |
+| CC BY | ⚠️ | ⚠️ | Credit the author as the license requires |
+| CC BY-SA | ⚠️ | ⚠️ | Credit, and the derived work must use the same license |
+| CC BY-ND | ⚠️ | ⚠️ | No modification of the work |
+| CC BY-NC (any NC variant) | ❌ | ❌ | Non-commercial only |
+| GPL | ⚠️ | ⚠️ | Distributed software that includes it must be released under GPL with its source code |
+| AGPL | ⚠️ | ⚠️ | Same, also when the software is offered as an online service |
+| Platform licenses (Unsplash, Pexels, Pixabay) | ✅ | ❌ unaltered copies | No selling of the file as such, no competing service |
+| "Free for personal use" | ❌ | ❌ | Buy a commercial license |
+| No license found | ❌ | ❌ | All rights reserved by default |
+
+- **Beyond the license**: a free file does not give rights on what it shows. Logos and brand names (trademark law), recognizable people (droit à l'image) and buildings or artworks still protected need their own authorization.
+- **AI-generated content**: check the terms of the tool that generated it, and whether the output imitates a protected work.
+- **Keep a credits file** in every project (CREDITS or LICENSES): resource, author, license, link, date checked.
+- **Output**: a table "Resource | License (link, date checked) | Inside a sold product | Resale of the file | Conditions | Verdict".
+- **Pitfalls**: an item whose license differs from the site's general license, a font file bundled in a sold template without checking embedding rights, a "free" mockup that forbids commercial use, a CDN library under a license that changed in a new version.
+- → Finding the resources: optimus-scout.
+
 ## Who to ask when the stakes are high
 
 | Situation | Professional or free help |
@@ -154,9 +184,11 @@ Explain every acronym in plain words the first time.
 - Technical protection of data, accounts, apps: **optimus-secure**.
 - Where legal texts appear on a page or in an app: **optimus-design**.
 - Marketing copy, pricing, sales pages: **optimus-growth** (law checks the promises).
+- Finding resources and their licenses: **optimus-scout**. Documented research on legal or economic topics: **optimus-scholar**.
 - Finding or auditing a new legal skill or plugin: **optimus**.
 - Order when several apply: law, then secure, then design, then growth.
 
 ## Changelog
 
 - 1.0 (2026-12-01): first version. Seven modules, French and EU law, verification on official sources with date.
+- 1.1 (2026-12-01): module 8, licenses and resale rights of third-party resources, used by optimus-scout and by optimus at every project.
