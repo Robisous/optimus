@@ -1,9 +1,19 @@
 # Optimus
 
-**Find, audit and install agent skills safely.**
-**Trouver, auditer et installer des skills d'agents IA en toute sécurité.**
+**A family of five agent skills: find and audit tools safely, then get expert help on law, security, design and growth.**
+**Une famille de cinq skills : trouver et auditer des outils en sécurité, puis avoir un expert en droit, sécurité, design et croissance.**
 
-An agent skill that turns "find me a skill for X" into a security audit: it reads every file before recommending, flags sensitive actions and red flags, and never installs anything without your explicit approval.
+| Skill | Answers the question | Never for |
+| --- | --- | --- |
+| [`optimus`](skills/optimus/SKILL.md) | Which tools should I use, and is the request clear? Finds and audits skills and plugins, grills open choices, routes work to the family | Doing the specialists' job |
+| [`optimus-law`](skills/optimus-law/SKILL.md) | Am I allowed, what does the law require? French and EU law, checked on official sources | Configuring a tool, writing sales copy |
+| [`optimus-secure`](skills/optimus-secure/SKILL.md) | How do I protect it? Personal security, websites and apps, customer data. Defensive only | Saying what the law requires |
+| [`optimus-design`](skills/optimus-design/SKILL.md) | What does it look like, how is it used? Websites, apps, software, games, art direction | Writing the copy that sells |
+| [`optimus-growth`](skills/optimus-growth/SKILL.md) | How do I get seen and sell? SEO, AI search, content, pricing, copywriting, ghost writing, product descriptions | Validating that a claim is legal |
+
+Order when several apply: **law, then secure, then design, then growth.** See [FAMILY.md](FAMILY.md) for the shared rules and the border cases.
+
+All five are text only: no scripts, no network calls at install, nothing to execute.
 
 ## Why / Pourquoi
 
@@ -13,7 +23,7 @@ Install counts are not proof of safety. While building this skill, I found a ski
 
 Les marketplaces de skills grandissent vite et tout n'y est pas sûr. Ce skill applique une règle simple : **on lit tout avant d'installer, et rien ne s'installe sans ton accord.**
 
-## What it does / Ce qu'il fait
+## What `optimus` does / Ce que fait `optimus`
 
 1. **Clarifies the need**: no skills "just in case".
 2. **Searches** skills.sh and GitHub, never links sent by DM.
@@ -30,15 +40,20 @@ An optional **fast track** lets the agent present the install card directly for 
 
 ## Install / Installation
 
-Copy `skills/optimus/SKILL.md` into your agent's skills folder, or upload it as a skill in your Claude account.
+Copy the folders you want from `skills/` into your agent's skills folder, or upload each `SKILL.md` as a skill in your Claude account (Settings, Capabilities, Skills). Each skill works alone; together, `optimus` routes work to the right specialist.
+
+Copie les dossiers voulus de `skills/` dans le dossier de skills de ton agent, ou importe chaque `SKILL.md` comme skill dans ton compte Claude.
 
 ```
 skills/
-└── optimus/
-    └── SKILL.md
+├── optimus/SKILL.md
+├── optimus-law/SKILL.md
+├── optimus-secure/SKILL.md
+├── optimus-design/SKILL.md
+└── optimus-growth/SKILL.md
 ```
 
-It is text only: no scripts, no network calls, nothing to execute.
+> optimus-law and optimus-secure are methods, not professional advice. For high stakes, see a lawyer or a certified security expert.
 
 ## Credits / Remerciements
 
