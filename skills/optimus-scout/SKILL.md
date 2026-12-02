@@ -1,11 +1,11 @@
 ---
 name: optimus-scout
-description: "Find free and reliable resources to build with: code and UI effects, web and app design, liquid glass, scroll animations, 3D models and textures, icons, fonts, illustrations, animations, sounds, photos, open data. Checks the source, the maintenance and the license, and gives a resale verdict for each resource (usable in a product you sell or not). Part of the Optimus family: not for finding skills or plugins (optimus), documented academic research (optimus-scholar), or legal questions beyond licenses (optimus-law)."
+description: "Find free, reliable resources to build with (code, UI effects, liquid glass, 3D, icons, fonts, sounds, photos, open data), with a resale verdict for each one."
 ---
 
 # Optimus Scout
 
-Version 1.1 (2026-12-01). Part of the Optimus family (optimus, optimus-law, optimus-secure, optimus-design, optimus-growth, optimus-scout, optimus-scholar).
+Version 1.2 (2026-12-02). Part of the Optimus family (optimus, optimus-law, optimus-secure, optimus-design, optimus-growth, optimus-scout, optimus-scholar).
 
 The scout of the family. It answers one question: **"Where do I find it, is it reliable, and can I sell what I build with it?"**
 
@@ -90,6 +90,7 @@ Nothing found is lost, so the same search is never done twice.
 | Illustrations | Open Peeps / unDraw | CC0 / own license | ✅ / ⚠️ no redistribution as a pack |
 | Animations | LottieFiles | Lottie Simple License | ⚠️ check each |
 | Sounds | Pixabay / Freesound | Pixabay license / per sound | ✅ in a project / ⚠️ keep CC0 or CC BY |
+| Sounds and images, wide search | Openverse (openly licensed media search, WordPress project) | Varies per item (CC0, CC BY, CC BY-NC) | ⚠️ keep CC0 or CC BY with credit, never NC |
 | Photos | Unsplash, Pexels | Own licenses | ✅ in a project, ❌ resale of unaltered photos |
 | Open data | data.gouv.fr, INSEE, Eurostat | Licence Ouverte 2.0, open terms | ✅ with source cited |
 | Lists to explore | awesome-cc0 and other "awesome" lists on GitHub | Varies | Check each item |
@@ -114,3 +115,4 @@ Nothing found is lost, so the same search is never done twice.
 
 - 1.0 (2026-12-01): first version. Need qualification, trust checks, catalog by category, resale verdict through optimus-law module 8, logging.
 - 1.1 (2026-12-01): keep and document every kept resource (tracking sheet, one note per resource in the notes vault, files stored with their license and credits).
+- 1.2 (2026-12-02): Openverse added to the catalog.
