@@ -1,11 +1,11 @@
 ---
 name: "optimus-design"
-description: "Visual and experience design for websites, apps, software and games: art direction across media, user experience, interface principles, game and gamification design, accessibility, motion graphics and short video, 3D web scenes. Orchestrates the installed design skills and the Design and Motion artifact types. Not for sales copy, legal content or security."
+description: "Visual and experience design for websites, apps, software and games: art direction across media, user experience, interface principles, game and gamification design, accessibility, motion personality and timing, motion graphics and short video, 3D web scenes. Orchestrates the installed design skills and the Design and Motion artifact types. Not for sales copy, legal content or security."
 ---
 
 # Optimus Design
 
-Version 1.3 (2026-12-02). Part of the Optimus family (optimus, optimus-law, optimus-secure, optimus-design, optimus-growth, optimus-scout, optimus-scholar).
+Version 1.4 (2026-12-02). Part of the Optimus family (optimus, optimus-law, optimus-secure, optimus-design, optimus-growth, optimus-scout, optimus-scholar).
 
 Answers one question: **"What does it look like, and how is it used?"** For websites, landing pages, apps, software, games and every visual support of a brand.
 
@@ -149,7 +149,7 @@ Pick one personality per product and keep it everywhere:
 - Use 3D only when it explains or sells better than a flat image (product you can turn, playful hero, game).
 - Keep it light: one hero scene per page, compressed models (glTF with Draco or meshopt), capped pixel ratio, a static fallback image for slow devices and reduced motion.
 - Load three.js as ES modules through an import map pinned to a fixed version; never an unpinned URL.
-- Use only models and textures with a clear free license (CC0 or similar) and credit them when the license asks for it.
+- Use only models and textures with a clear free license (CC0 or similar), found and checked with optimus-scout, and credit them when the license asks for it.
 
 ## Answer format
 
@@ -172,6 +172,8 @@ Skills used: optimus-design (+ installed design skills used)
 - Sales text, product descriptions, social captions: **optimus-growth**.
 - Legal notices, consent, terms, data of minors: **optimus-law**.
 - Login, forms, uploads, payments security: **optimus-secure**.
+- Fonts, icons, illustrations, 3D models, effects and sounds with a resale verdict: **optimus-scout**.
+- Facts and figures shown in a design (charts, claims, statistics): **optimus-scholar**.
 - Finding or auditing a new design skill or plugin: **optimus**.
 - Order when several apply: law, then secure, then design, then growth.
 
@@ -181,3 +183,4 @@ Skills used: optimus-design (+ installed design skills used)
 - 1.1 (2026-12-01): modules Motion graphics and short video, and 3D on the web; orchestration of the Motion artifact type, video-making, gsap-scrolltrigger and the Three.js skills.
 - 1.2 (2026-12-02): reference analysis in three layers (design DNA, without scripts, inspiration never copy) and motion personality and timing tables (from LottieFiles motion-design, MIT).
 - 1.3 (2026-12-02): reference analysis (design DNA) removed at the user's request; motion tables kept.
+- 1.4 (2026-12-02): hand-offs to optimus-scout (assets and licenses) and optimus-scholar (figures shown in designs).
