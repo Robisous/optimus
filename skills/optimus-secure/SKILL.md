@@ -5,7 +5,7 @@ description: "Practical security for individuals and small online businesses: pa
 
 # Optimus Secure
 
-Version 1.0 (2026-12-01). Part of the Optimus family (optimus, optimus-law, optimus-secure, optimus-design, optimus-growth).
+Version 1.1 (2026-12-02). Part of the Optimus family (optimus, optimus-law, optimus-secure, optimus-design, optimus-growth, optimus-scout, optimus-scholar).
 
 Answers one question: **"How do I protect it?"** For people protecting their own accounts and devices, and for solo founders protecting their own sites, apps and customers.
 
@@ -128,6 +128,23 @@ Reference: OWASP Top 10 and OWASP ASVS.
 5. **Get help**: cybermalveillance.gouv.fr lists vetted professionals; file a complaint if a crime occurred.
 6. **Learn**: fix the cause, add a checklist item so it does not happen again.
 
+## Module E. Production readiness (reliability)
+
+The question: "Will it hold when real customers use it?" AI-built apps often skip what keeps a product up: limits, retries, backups, monitoring. Size the advice to the product's stage, explain each term in one plain sentence, and never recommend infrastructure the product does not need yet.
+
+**Step 1. Find the stage**, then check only that stage and the ones below it.
+
+| Stage | Looks like | Check |
+|---|---|---|
+| 1. Simple app | One HTML page or static site, data in the browser, no accounts | Data export and import (the user's backup), versioned deploys with a way to roll back, an uptime check, timeouts on every outside call, a clear error message instead of a blank page |
+| 2. Real product | Accounts, a database, payments, emails (Supabase, Firebase, Stripe, Gumroad) | Rate limiting on login, forms and API; caching of static files (CDN); database indexes on filtered columns and pagination on every list; retries with exponential backoff on calls to providers; idempotency on payments and webhooks (one event processed once, even if sent twice); scheduled jobs (cron) with logs; failed jobs kept for a retry, never silently lost (dead letter); automatic checks before each deploy (CI); separate test and production environments; daily backups with a restore actually tested; error monitoring with alerts |
+| 3. Growing | Steady traffic, a team, real-time features | Load balancing, reverse proxy or API gateway, message queues and publish/subscribe, real-time choice (WebSockets, server-sent events or simple polling), containers (Docker), circuit breakers that stop calling a failing service. Usually provided by the host: use the platform's feature before building one |
+| 4. Large scale | Many services, many teams | Kubernetes, service discovery, distributed transactions and sagas, event-driven architecture. Rarely needed by a small online business: say so plainly |
+
+**Step 2. Report** as a table "Item | What it means in one sentence | Status (✅ / ⚠️ / ❌) | What to do", most urgent first. Recommend the host's built-in option before custom code.
+
+→ Interface for errors, loading and empty states: optimus-design.
+
 ## Official sources
 
 | Topic | Source |
@@ -148,3 +165,4 @@ Reference: OWASP Top 10 and OWASP ASVS.
 ## Changelog
 
 - 1.0 (2026-12-01): first version. Personal security, 20-point web and app checklist, customer data, incident response.
+- 1.1 (2026-12-02): module E, production readiness by stage (limits, retries, idempotency, backups, monitoring, scale), so apps built with AI hold up with real customers.
