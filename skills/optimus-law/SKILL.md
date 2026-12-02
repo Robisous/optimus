@@ -1,6 +1,6 @@
 ---
 name: optimus-law
-description: "French and EU law method for business and personal questions: company creation, contracts and terms of sale, GDPR obligations, employment and apprenticeship, employee protection, international trade, CSR, ethics and duty of vigilance, consumer and housing matters, licenses and resale rights of third-party resources (code, fonts, images, 3D, sounds). Verifies every rule on official sources (Legifrance, EUR-Lex, service-public.fr, CNIL, URSSAF) and cites them with the date checked. Part of the Optimus family: not for technical security (optimus-secure), design (optimus-design) or marketing copy (optimus-growth). Not legal advice."
+description: "French and EU law method for business and personal questions: company creation, contracts and terms of sale, GDPR obligations, employment and apprenticeship, employee protection, international trade, CSR, ethics and duty of vigilance, consumer and housing matters, licenses and resale rights of third-party resources (code, fonts, images, 3D, sounds). Verifies every rule on official sources and cites them with the date checked. Not for technical security, design or marketing copy. Not legal advice."
 ---
 
 # Optimus Law
