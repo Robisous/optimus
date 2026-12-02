@@ -1,15 +1,17 @@
 ---
 name: optimus
-description: "Find, audit and install agent skills and plugins safely, challenge requests before building, and route work to the Optimus family (optimus-law, optimus-secure, optimus-design, optimus-growth, optimus-scout, optimus-scholar). Use when the user asks for a skill, shares a skill link or wants to install one, and proactively at the start of any task that produces something (presentation, design, website, document, analysis, marketing, video, legal or security question): grill open choices in one short round, open the right specialists, use the installed skills and plugins that fit, and look for verified new ones. Also for 'grill me'. Never installs without explicit approval."
+description: "Find, audit and install agent skills and plugins safely, challenge requests before building, and route work to the Optimus family (law, secure, design, growth, scout, scholar). Use when the user asks for a skill or plugin, and proactively at the start of any task that produces something: grill open choices in one short round, open the right specialists, use the installed skills that fit, check resale rights of third-party resources. Also for 'grill me'. Never installs without explicit approval."
 ---
 
 # Optimus
+
+Version 1.4 (2026-12-02). Leader of the Optimus family (optimus, optimus-law, optimus-secure, optimus-design, optimus-growth, optimus-scout, optimus-scholar).
 
 A security-first way to find and install agent skills.
 
 Why it exists: skill marketplaces grow fast and are not all safe. In February 2026, Snyk scanned 3,984 skills from ClawHub and skills.sh: 76 contained confirmed malicious payloads (credential theft, backdoors, data exfiltration) and 13.4% had at least one critical security issue. Popularity is not proof of safety: install counts can be inflated and copies of popular skills appear under unknown accounts.
 
-Answer in the user's language. Keep reports short and visual (tables, short lists).
+Answer in the user's language. Keep reports short and visual (tables, short lists). Never use em dashes.
 
 ## Golden rules
 
@@ -204,3 +206,4 @@ If any condition fails or there is any doubt, use the normal flow. Always state 
 - 1.1 (2026-12-01): Optimus family routing (optimus-law, optimus-secure, optimus-design, optimus-growth), order of intervention and shared borders.
 - 1.2 (2026-12-01): new family members optimus-scout (resources) and optimus-scholar (cited research), resale check at every project through optimus-law module 8.
 - 1.3 (2026-12-01): proactive mode opens optimus-scout and optimus-scholar when a task needs resources or sourced facts, and checks what they already documented before searching again.
+- 1.4 (2026-12-02): version line, no em dashes rule, descriptions aligned across the family after the full audit.
