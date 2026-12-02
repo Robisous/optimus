@@ -1,11 +1,11 @@
 ---
 name: optimus-growth
-description: "Online business growth: marketing strategy and positioning, SEO, visibility in AI answers (ChatGPT, Perplexity, AI Overviews), content strategy, pricing, sales pages and copywriting, ghost writing in the user's voice, product descriptions, buying psychology, social media. Use for anything about getting seen and selling online. Part of the Optimus family: not for legal checks (optimus-law), security (optimus-secure) or visual and UX design (optimus-design)."
+description: "Online business growth: marketing strategy and positioning, SEO, visibility in AI answers, content strategy, pricing, sales pages and copywriting, ghost writing in the user's voice, product descriptions, buying psychology, social media, faceless content brands. Not for legal checks, security or visual design."
 ---
 
 # Optimus Growth
 
-Version 1.2 (2026-12-02). Part of the Optimus family (optimus, optimus-law, optimus-secure, optimus-design, optimus-growth, optimus-scout, optimus-scholar).
+Version 1.3 (2026-12-02). Part of the Optimus family (optimus, optimus-law, optimus-secure, optimus-design, optimus-growth, optimus-scout, optimus-scholar).
 
 Answers one question: **"How do I get seen and sell online?"** For solo founders and small teams selling digital products, apps, services or physical goods.
 
@@ -150,6 +150,8 @@ Skills used: optimus-growth (+ copywriting / marketing-psychology if used)
 - Is this promise, price display, review or guarantee legal? **optimus-law**.
 - Layout, visual identity, interface of the page or app: **optimus-design**.
 - Forms, payments, customer data protection: **optimus-secure**.
+- Market figures, studies and statistics used in a strategy or on a sales page: **optimus-scholar** (cited and dated, never invented).
+- Images, music, sounds and fonts for content and pages, with a resale verdict: **optimus-scout**.
 - Finding or auditing a new marketing skill or plugin: **optimus**.
 - Order when several apply: law, then secure, then design, then growth.
 
@@ -162,3 +164,4 @@ Methods adapted and rewritten from the MIT-licensed skills `pricing`, `seo-audit
 - 1.0 (2026-12-01): first version. Ten modules, positioning card, orchestration of copywriting and marketing-psychology.
 - 1.1 (2026-12-02): module 11, faceless content brand pipeline in six steps (niche, concept, hook and cover, format, script system, production system). Idea from a public post by Arnas Gintalas (Instagram, November 2026), rewritten.
 - 1.2 (2026-12-02): humanizer as the last pass on published or sent text.
+- 1.3 (2026-12-02): hand-offs to optimus-scholar (sourced figures) and optimus-scout (licensed media).
