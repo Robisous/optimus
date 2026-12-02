@@ -1,11 +1,11 @@
 ---
 name: optimus-secure
-description: "Practical security for individuals and small online businesses: passwords and passkeys, two-factor authentication, account recovery, backups, phishing and scams, devices, and the security of websites and apps (API keys, authentication, databases, forms, uploads, HTTPS, headers, dependencies, customer data, payments, incident response). Defensive only. Part of the Optimus family: not for what the law requires (optimus-law), interface design (optimus-design) or marketing (optimus-growth)."
+description: "Practical security for individuals and small online businesses: passwords and passkeys, two-factor authentication, backups, phishing and scams, devices, the security of websites and apps (keys, authentication, databases, forms, HTTPS, headers, dependencies, customer data, payments, incident response) and production readiness (limits, retries, backups, monitoring). Defensive only. Not for legal obligations, design or marketing."
 ---
 
 # Optimus Secure
 
-Version 1.1 (2026-12-02). Part of the Optimus family (optimus, optimus-law, optimus-secure, optimus-design, optimus-growth, optimus-scout, optimus-scholar).
+Version 1.2 (2026-12-02). Part of the Optimus family (optimus, optimus-law, optimus-secure, optimus-design, optimus-growth, optimus-scout, optimus-scholar).
 
 Answers one question: **"How do I protect it?"** For people protecting their own accounts and devices, and for solo founders protecting their own sites, apps and customers.
 
@@ -159,6 +159,7 @@ The question: "Will it hold when real customers use it?" AI-built apps often ski
 - What the law requires (GDPR, breach notification, retention): **optimus-law**.
 - How security features look and feel (login screens, consent banners): **optimus-design**.
 - Trust signals on sales pages: **optimus-growth**.
+- Third-party code, libraries and effects found with **optimus-scout**: check them here (network calls, pinned version, dependencies) before they go into a product.
 - Auditing a security skill or plugin before installing it: **optimus**.
 - Order when several apply: law, then secure, then design, then growth.
 
@@ -166,3 +167,4 @@ The question: "Will it hold when real customers use it?" AI-built apps often ski
 
 - 1.0 (2026-12-01): first version. Personal security, 20-point web and app checklist, customer data, incident response.
 - 1.1 (2026-12-02): module E, production readiness by stage (limits, retries, idempotency, backups, monitoring, scale), so apps built with AI hold up with real customers.
+- 1.2 (2026-12-02): hand-off from optimus-scout for third-party code checks.
