@@ -5,7 +5,7 @@ description: "Online business growth: marketing strategy and positioning, SEO, v
 
 # Optimus Growth
 
-Version 1.0 (2026-12-01). Part of the Optimus family (optimus, optimus-law, optimus-secure, optimus-design, optimus-growth).
+Version 1.2 (2026-12-02). Part of the Optimus family (optimus, optimus-law, optimus-secure, optimus-design, optimus-growth, optimus-scout, optimus-scholar).
 
 Answers one question: **"How do I get seen and sell online?"** For solo founders and small teams selling digital products, apps, services or physical goods.
 
@@ -18,7 +18,7 @@ Answer in the user's language. Keep answers short and visual (tables, short list
 3. **Data drifts.** Market stats, algorithm facts and platform rules change: verify before quoting, give the source and date, distrust stats without either.
 4. **Same content for people and AI.** Never write separate "AI bait" versions or mass-produce thin pages.
 5. **Owned beats rented.** Every channel should feed something the user owns (email list, site, community).
-6. **Use the installed specialists**: `copywriting` for page copy, `marketing-psychology` for persuasion and pricing psychology. This skill sets the strategy and orchestrates; it does not duplicate them.
+6. **Use the installed specialists**: `copywriting` for page copy, `marketing-psychology` for persuasion and pricing psychology, `humanizer` as the last pass on any text meant to be published or sent (it removes AI writing tells without changing the facts). This skill sets the strategy and orchestrates; it does not duplicate them.
 
 ## Start: the positioning card
 
@@ -119,6 +119,19 @@ Delegate to the `marketing-psychology` skill for the models (anchoring, social p
 - **Bring people to an owned asset**: newsletter, free resource, waitlist.
 - **Measure**: saves, shares and clicks matter more than likes.
 
+### 11. Faceless content brand (pages without showing your face)
+
+A six-step pipeline to build a theme page on Instagram, TikTok or YouTube Shorts with AI visuals and an AI voice. Each step is one prompt that ends with a recommendation, not a list.
+
+1. **Niche**: 7 niche ideas where people already save and share this kind of content and AI visuals keep the cost low. For each: the curiosity it feeds, why people come back, how many topics it can hold, how crowded it is, why pages in it usually stall. Rank by demand-to-effort and pick 2. No niche that needs a face, no trend that dies in a month.
+2. **Concept**: one repeatable promise (what a follower expects before tapping), 3 angles (curiosity, tension, mastery) and who each attracts, then name options, a one-line identity a stranger would repeat, and the rules every post follows so the page feels like one show.
+3. **Hook and cover**: 10 hooks per idea, each opening a curiosity gap with a different mechanism; for the best 3, the exact cover (subject, focal point, contrast). Flag hooks that give the answer away. Say which to test first.
+4. **Format**: one reusable structure built for watch time and shares: payoff in the first 3 seconds, open loops and where each closes, re-hooks before attention drops, an ending that makes the next post a must, ideal length.
+5. **Script system**: a reusable 6 to 7 line script prompt for any topic in the format, clean narration only (ready for an AI voice), retention beats built in. Run it once on a real topic and say what to adjust.
+6. **Production system**: a 30 to 60 minute daily pipeline next to a job: each step from idea to posted video, what AI does at each step, the tools (visuals, voice, music, captions), a pass or fail checklist before posting (hook, payoff, pacing), batching a week in one session, and turning followers into an email list for one small digital product.
+
+**Guardrails**: label AI-generated content where the platform requires it and check its monetization rules; music, sounds and visuals with a license that allows commercial use (→ optimus-scout); a cloned voice only if it is the user's own or licensed for it; no invented follower counts, results or testimonials.
+
 ## Answer format
 
 ```
@@ -147,3 +160,5 @@ Methods adapted and rewritten from the MIT-licensed skills `pricing`, `seo-audit
 ## Changelog
 
 - 1.0 (2026-12-01): first version. Ten modules, positioning card, orchestration of copywriting and marketing-psychology.
+- 1.1 (2026-12-02): module 11, faceless content brand pipeline in six steps (niche, concept, hook and cover, format, script system, production system). Idea from a public post by Arnas Gintalas (Instagram, November 2026), rewritten.
+- 1.2 (2026-12-02): humanizer as the last pass on published or sent text.
