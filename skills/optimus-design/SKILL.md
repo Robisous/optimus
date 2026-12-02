@@ -5,7 +5,7 @@ description: "Visual and experience design for websites, apps, software and game
 
 # Optimus Design
 
-Version 1.1 (2026-12-01). Part of the Optimus family (optimus, optimus-law, optimus-secure, optimus-design, optimus-growth).
+Version 1.3 (2026-12-02). Part of the Optimus family (optimus, optimus-law, optimus-secure, optimus-design, optimus-growth, optimus-scout, optimus-scholar).
 
 Answers one question: **"What does it look like, and how is it used?"** For websites, landing pages, apps, software, games and every visual support of a brand.
 
@@ -126,6 +126,24 @@ For product demos, explainers, social clips (Reels, TikTok, Shorts), animated ch
 - **Tools in this environment**: the Motion artifact type and the `video-making` skill for videos; `gsap-scrolltrigger` and the Three.js skills for animated web pages. Command-line video pipelines (Remotion, Hyperframes, FFmpeg scripts run by the user) are out of scope in the chat app: say so plainly and offer the in-app route.
 - **Honesty**: no fake interface footage presented as the real product, no invented numbers in animated charts.
 
+### Motion personality and timing (interfaces and clips)
+
+Pick one personality per product and keep it everywhere:
+
+| Personality | Durations | Easing | Overshoot | Fits |
+|---|---|---|---|---|
+| Playful | 150 to 300 ms | ease-out-back | 10 to 20 % | games, education, kids and teens |
+| Premium | 350 to 600 ms | cubic-bezier(0.4, 0, 0.2, 1) | none | luxury, portfolio |
+| Corporate | 200 to 400 ms | cubic-bezier(0.2, 0, 0, 1) | 0 to 3 % | SaaS, dashboards (default for interfaces) |
+| Energetic | 100 to 250 ms | ease-out-expo | 15 to 30 % | sport, launches, social clips |
+
+- **Durations by element**: micro-feedback 80 to 120 ms, button press 120 to 180 ms, icon change 150 to 250 ms, card 200 to 350 ms, modal 300 to 400 ms, page transition 400 to 600 ms, dramatic reveal 600 to 1,200 ms. Longer distance, slightly longer duration. Entrances last 30 to 50 % longer than exits.
+- **Easing by direction**: entrance decelerates (ease-out), exit accelerates (ease-in), on-screen moves ease in and out, loops use a sine curve. Linear only for spinners and progress bars.
+- **Choreography**: the main element moves first; elements enter from the same side; with 3 or more elements, at most a third move at once; a whole stagger stays under 500 ms.
+- **Emotion**: calm means slow and smooth curves, urgency means short and straight, joy means arcs and a small bounce. Pick the emotion before the curve.
+- **Restraint wins in interfaces**: secondary and ambient motion are for clips, heroes and illustrations; in a working interface keep motion short and functional (see emil-design-eng), and always respect reduced-motion settings.
+- Tables adapted from the official LottieFiles `motion-design` skill (MIT).
+
 ## Module 7. 3D on the web
 
 - Use 3D only when it explains or sells better than a flat image (product you can turn, playful hero, game).
@@ -161,3 +179,5 @@ Skills used: optimus-design (+ installed design skills used)
 
 - 1.0 (2026-12-01): first version. Art direction across media, UX principles, websites, games and gamification, accessibility, orchestration of installed design skills.
 - 1.1 (2026-12-01): modules Motion graphics and short video, and 3D on the web; orchestration of the Motion artifact type, video-making, gsap-scrolltrigger and the Three.js skills.
+- 1.2 (2026-12-02): reference analysis in three layers (design DNA, without scripts, inspiration never copy) and motion personality and timing tables (from LottieFiles motion-design, MIT).
+- 1.3 (2026-12-02): reference analysis (design DNA) removed at the user's request; motion tables kept.
