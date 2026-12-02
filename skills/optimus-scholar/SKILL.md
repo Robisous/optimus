@@ -1,6 +1,6 @@
 ---
 name: optimus-scholar
-description: "Documented research in the style of an academic answer engine: every claim cited with its source and the date consulted, key facts cross-checked on at least two independent sources, priority to academic, official and statistical sources (Google Scholar, OpenAlex, HAL, theses.fr, arXiv, Persée, OpenEdition, INSEE, Eurostat, OECD). For coursework, strategic diagnoses, market studies, literature reviews and any question that needs reliable figures. Part of the Optimus family: not for finding reusable resources (optimus-scout) or skills (optimus)."
+description: "Cited, dated research from academic, official and statistical sources, cross-checked, for coursework, strategic diagnoses, market studies and reliable figures."
 ---
 
 # Optimus Scholar
